@@ -1,5 +1,5 @@
 // Usa SIEMPRE la URL de producción (evita CORS del test URL)
-  const WEBHOOK_URL = 'https://carmen1.app.n8n.cloud/webhook-test/operaciones_aritmeticas';
+  const WEBHOOK_URL = 'https://covadonga1.app.n8n.cloud/webhook-test/operaciones_aritmeticas';
   const PY_API_URL  = ''; // opcional
 
   const btn      = document.getElementById('btnCalcular');
@@ -90,5 +90,6 @@
   function escapeHTML(s=''){return s.replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));}
 
   btnTheme?.addEventListener('click', () => document.body.classList.toggle('alt-theme'));
+
 
 
